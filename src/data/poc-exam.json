@@ -1,0 +1,227 @@
+{
+  "id": "exani-ine-2025-poc",
+  "title": "EXANI-INE 2025",
+  "subtitle": "Evaluación de ingreso a la educación superior",
+  "instructions": [
+    {
+      "title": "Estructura y Tiempo",
+      "icon": "schedule",
+      "items": [
+        "El examen consta de <strong>2 secciones principales</strong>.",
+        "Dispondrás de <strong>60 minutos</strong> por sección.",
+        "La transición entre secciones es automática al finalizar el tiempo."
+      ]
+    },
+    {
+      "title": "Navegación",
+      "icon": "explore",
+      "items": [
+        "Navegación <strong>libre</strong> dentro de la sección activa.",
+        "Puedes marcar preguntas para revisión posterior usando el grid.",
+        "Una vez finalizada una sección, no podrás regresar a ella."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-math",
+      "title": "Sección 1: Matemáticas",
+      "icon": "calculate",
+      "timeLimitSeconds": 3600,
+      "questions": [
+        {
+          "id": "q-math-1",
+          "number": 1,
+          "text": "Si Ana vence a Beatriz, y Beatriz vence a Carlos, pero Carlos empata con Ana. Basado estrictamente en estas premisas lógicas, ¿cuál de las siguientes conclusiones es necesariamente verdadera?",
+          "value": 2,
+          "options": [
+            {
+              "id": "opt-m1-a",
+              "label": "A",
+              "text": "Ana es la ganadora indiscutible del torneo."
+            },
+            {
+              "id": "opt-m1-b",
+              "label": "B",
+              "text": "Beatriz es la jugadora más débil del grupo."
+            },
+            {
+              "id": "opt-m1-c",
+              "label": "C",
+              "text": "No existe una transitividad estricta de victorias entre los tres jugadores."
+            },
+            {
+              "id": "opt-m1-d",
+              "label": "D",
+              "text": "Carlos acumuló más puntos que Ana."
+            },
+            {
+              "id": "opt-m1-e",
+              "label": "E",
+              "text": "Todos los jugadores obtuvieron la misma cantidad de puntos finales."
+            }
+          ],
+          "correctOptionId": "opt-m1-c"
+        },
+        {
+          "id": "q-math-2",
+          "number": 2,
+          "text": "¿Cuál es el resultado de simplificar la expresión (3x²y³)² cuando x = 2 y y = 1?",
+          "value": 2,
+          "options": [
+            { "id": "opt-m2-a", "label": "A", "text": "36" },
+            { "id": "opt-m2-b", "label": "B", "text": "72" },
+            { "id": "opt-m2-c", "label": "C", "text": "144" },
+            { "id": "opt-m2-d", "label": "D", "text": "18" },
+            { "id": "opt-m2-e", "label": "E", "text": "12" }
+          ],
+          "correctOptionId": "opt-m2-c"
+        },
+        {
+          "id": "q-math-3",
+          "number": 3,
+          "text": "Un tren viaja a 90 km/h. ¿Cuántos minutos tarda en recorrer 30 kilómetros?",
+          "value": 2,
+          "options": [
+            { "id": "opt-m3-a", "label": "A", "text": "15 minutos" },
+            { "id": "opt-m3-b", "label": "B", "text": "20 minutos" },
+            { "id": "opt-m3-c", "label": "C", "text": "25 minutos" },
+            { "id": "opt-m3-d", "label": "D", "text": "30 minutos" },
+            { "id": "opt-m3-e", "label": "E", "text": "10 minutos" }
+          ],
+          "correctOptionId": "opt-m3-b"
+        },
+        {
+          "id": "q-math-4",
+          "number": 4,
+          "text": "En una sucesión aritmética, el primer término es 5 y la diferencia común es 3. ¿Cuál es el valor del décimo término?",
+          "value": 2,
+          "options": [
+            { "id": "opt-m4-a", "label": "A", "text": "28" },
+            { "id": "opt-m4-b", "label": "B", "text": "32" },
+            { "id": "opt-m4-c", "label": "C", "text": "35" },
+            { "id": "opt-m4-d", "label": "D", "text": "30" },
+            { "id": "opt-m4-e", "label": "E", "text": "25" }
+          ],
+          "correctOptionId": "opt-m4-b"
+        },
+        {
+          "id": "q-math-5",
+          "number": 5,
+          "text": "Si el área de un círculo es 64π, ¿cuál es su circunferencia?",
+          "value": 2,
+          "options": [
+            { "id": "opt-m5-a", "label": "A", "text": "8π" },
+            { "id": "opt-m5-b", "label": "B", "text": "16π" },
+            { "id": "opt-m5-c", "label": "C", "text": "32π" },
+            { "id": "opt-m5-d", "label": "D", "text": "64π" },
+            { "id": "opt-m5-e", "label": "E", "text": "4π" }
+          ],
+          "correctOptionId": "opt-m5-b"
+        }
+      ]
+    },
+    {
+      "id": "section-lang",
+      "title": "Sección 2: Lenguaje",
+      "icon": "menu_book",
+      "timeLimitSeconds": 3600,
+      "questions": [
+        {
+          "id": "q-lang-1",
+          "number": 1,
+          "text": "¿Cuál de las siguientes opciones completa correctamente la oración: 'A pesar de _____, logró terminar su tesis a tiempo'?",
+          "value": 2,
+          "options": [
+            { "id": "opt-l1-a", "label": "A", "text": "las dificultades" },
+            { "id": "opt-l1-b", "label": "B", "text": "la dificultad" },
+            { "id": "opt-l1-c", "label": "C", "text": "los dificultades" },
+            { "id": "opt-l1-d", "label": "D", "text": "las dificilidades" },
+            { "id": "opt-l1-e", "label": "E", "text": "dificultad" }
+          ],
+          "correctOptionId": "opt-l1-a"
+        },
+        {
+          "id": "q-lang-2",
+          "number": 2,
+          "text": "Identifique la figura retórica presente en la frase: 'El viento susurraba entre los árboles'.",
+          "value": 2,
+          "options": [
+            { "id": "opt-l2-a", "label": "A", "text": "Metáfora" },
+            { "id": "opt-l2-b", "label": "B", "text": "Personificación" },
+            { "id": "opt-l2-c", "label": "C", "text": "Hipérbole" },
+            { "id": "opt-l2-d", "label": "D", "text": "Símil" },
+            { "id": "opt-l2-e", "label": "E", "text": "Oxímoron" }
+          ],
+          "correctOptionId": "opt-l2-b"
+        },
+        {
+          "id": "q-lang-3",
+          "number": 3,
+          "text": "¿Cuál es el antónimo de la palabra 'efímero'?",
+          "value": 2,
+          "options": [
+            { "id": "opt-l3-a", "label": "A", "text": "Rápido" },
+            { "id": "opt-l3-b", "label": "B", "text": "Breve" },
+            { "id": "opt-l3-c", "label": "C", "text": "Permanente" },
+            { "id": "opt-l3-d", "label": "D", "text": "Fugaz" },
+            { "id": "opt-l3-e", "label": "E", "text": "Momentáneo" }
+          ],
+          "correctOptionId": "opt-l3-c"
+        },
+        {
+          "id": "q-lang-4",
+          "number": 4,
+          "text": "Seleccione la opción que presenta un uso correcto de los signos de puntuación:",
+          "value": 2,
+          "options": [
+            {
+              "id": "opt-l4-a",
+              "label": "A",
+              "text": "Fui a la tienda, compré leche, pan y huevos."
+            },
+            {
+              "id": "opt-l4-b",
+              "label": "B",
+              "text": "Fui a la tienda; compré leche pan y huevos."
+            },
+            {
+              "id": "opt-l4-c",
+              "label": "C",
+              "text": "Fui a la tienda compré leche, pan, y huevos."
+            },
+            {
+              "id": "opt-l4-d",
+              "label": "D",
+              "text": "Fui a la tienda, compré leche pan y huevos."
+            },
+            {
+              "id": "opt-l4-e",
+              "label": "E",
+              "text": "Fui a la tienda; compré leche, pan y huevos."
+            }
+          ],
+          "correctOptionId": "opt-l4-a"
+        },
+        {
+          "id": "q-lang-5",
+          "number": 5,
+          "text": "¿Qué tipo de texto es predominantemente expositivo?",
+          "value": 2,
+          "options": [
+            { "id": "opt-l5-a", "label": "A", "text": "Un poema lírico" },
+            {
+              "id": "opt-l5-b",
+              "label": "B",
+              "text": "Un manual de instrucciones"
+            },
+            { "id": "opt-l5-c", "label": "C", "text": "Una novela policiaca" },
+            { "id": "opt-l5-d", "label": "D", "text": "Una carta personal" },
+            { "id": "opt-l5-e", "label": "E", "text": "Un discurso político" }
+          ],
+          "correctOptionId": "opt-l5-b"
+        }
+      ]
+    }
+  ]
+}
